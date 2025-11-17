@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Quantum Llama Café ☕🦙</title>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Press+Start+2P&family=Orbitron:wght@900&display=swap');
+    
+    body {
+      margin: 0; padding: 0;
+      background: linear-gradient(45deg, #ff6ec4, #7873f5, #42e8e0);
+      color: #fff;
+      font-family: 'Press Start 2P', cursive;
+      text-align: center;
+      overflow-x: hidden;
+      animation: hue 15s infinite linear;
+    }
+    @keyframes hue {
+      0% { filter: hue-rotate(0deg); }
+      100% { filter: hue-rotate(360deg); }
+    }
+    h1 {
+      font-family: 'Orbitron', sans-serif;
+      font-size: 4rem;
+      margin: 4rem 1rem 1rem;
+      text-shadow: 0 0 20px #fff;
+    }
+    p { font-size: 1.3rem; margin: 2rem; line-height: 1.8; }
+    .llama {
+      font-size: 12rem;
+      animation: float 6s ease-in-out infinite;
+    }
+    @keyframes float {
+      0%, 100% { transform: translateY(0); }
+      50% { transform: translateY(-30px); }
+    }
+    button {
+      background: #000;
+      color: #0f0;
+      border: 4px solid #0f0;
+      padding: 1.5rem 3rem;
+      font-family: 'Press Start 2P';
+      font-size: 1.5rem;
+      cursor: pointer;
+      margin: 3rem;
+      box-shadow: 0 0 30px #0f0;
+      transition: all 0.3s;
+    }
+    button:hover {
+      background: #0f0;
+      color: #000;
+      box-shadow: 0 0 50px #0f0;
+    }
+    footer { margin: 5rem 0 2rem; font-size: 0.8rem; opacity: 0.7; }
+  </style>
+</head>
+<body>
+  <h1>Quantum Llama Café</h1>
+  <div class="llama">🦙☕</div>
+  <p>
+    Welcome to the only café where your coffee is both brewed and unbrewed<br>
+    until you observe it. Schrödinger-approved lattes since 2025.
+  </p>
+  <p>
+    Today’s Special: <br>
+    <strong>Entangled Espresso</strong> – Drink one, your soulmate feels the caffeine.
+  </p>
+  <button onclick="alert('☕ Your quantum latte has been teleported into the 7th dimension. Enjoy!')">
+    ORDER NOW
+  </button>
+  <p>Warning: May cause spontaneous wave function collapse.</p>
+  
+  <footer>
+    © 2025 Quantum Llama Café – Existing in all timelines simultaneously
+  </footer>
+</body>
+</html>
